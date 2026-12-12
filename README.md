@@ -19,6 +19,7 @@ mesajlar, kayıt, kronometre ve kilit açılış animasyonu.
    kurulan her uygulamada bunu gösterir.
    - Uyarıyı **Kapat**
    - **Ayarlar › Uygulamalar › Dynamic Isle › sağ üstteki ⋮ › Kısıtlı ayarlara izin ver**
+     (Android 16-17 / One UI 8-9'da bu menü **Uygulamalar › Dynamic Isle › İzinler** sayfasının sağ üstünde)
    - Tekrar **Erişilebilirlik › Yüklü uygulamalar › Dynamic Isle Ada** › aç
 
 Sonra uygulamadaki **Bildirim erişimi** ve **Pil kısıtlaması yok** adımlarını tamamla.
@@ -35,7 +36,7 @@ Sonra uygulamadaki **Bildirim erişimi** ve **Pil kısıtlaması yok** adımlar�
 
 **English:** Dynamic Island–style overlay for Android (tested on Samsung). Free, no ads, no internet permission.
 Download the APK from [Releases](https://github.com/SalihKocaturk/DynamicIsle-Beta/releases).
-If Android shows *"Restricted setting"*, open **Settings › Apps › Dynamic Isle › ⋮ › Allow restricted settings**.
+If Android shows *"Restricted setting"*, open **Settings › Apps › Dynamic Isle › ⋮ › Allow restricted settings** (on Android 16+: **Apps › Dynamic Isle › Permissions › ⋮**).
 
 "Dynamic Island" is a trademark of Apple Inc. Dynamic Isle is not affiliated with Apple Inc.
 Bu depo yalnızca sürüm dosyalarını içerir; uygulamanın kaynak kodu burada değildir.
