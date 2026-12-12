@@ -14,7 +14,7 @@ mesajlar, kayıt, kronometre ve kilit açılış animasyonu.
 
 ## Kurulum (3 adım)
 
-🎬 **Videolu anlatım:** [salihkocaturk.github.io/DynamicIsle-Beta/kurulum.html](https://salihkocaturk.github.io/DynamicIsle-Beta/kurulum.html)
+🎬 **Videolu anlatım:** [salihkocaturk.github.io/DynamicIsle-Beta/kurulum.html](https://salihkocaturk.github.io/DynamicIsle-Beta/kurulum.html) · [YouTube](https://youtube.com/shorts/5wALCNkiy3s)
 
 1. APK'yı aç ve **Yükle** de. "Bilinmeyen uygulamalar" izni sorarsa ver.
 2. Uygulamada **Erişilebilirlik**'e dokun, gösterilen adımları izle.
