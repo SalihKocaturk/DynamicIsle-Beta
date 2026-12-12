@@ -15,11 +15,11 @@ mesajlar, kayıt, kronometre ve kilit açılış animasyonu.
 ## Kurulum (3 adım)
 1. APK'yı aç ve **Yükle** de. "Bilinmeyen uygulamalar" izni sorarsa ver.
 2. Uygulamada **Erişilebilirlik**'e dokun, gösterilen adımları izle.
-3. **"Uygulamanın erişimi reddedildi / Kısıtlı ayar"** uyarısı çıkarsa bu normal: Android, Play Store dışından
-   kurulan her uygulamada bunu gösterir.
-   - Uyarıyı **Kapat**
-   - **Ayarlar › Uygulamalar › Dynamic Isle › sağ üstteki ⋮ › Kısıtlı ayarlara izin ver**
-     (Android 16-17 / One UI 8-9'da bu menü **Uygulamalar › Dynamic Isle › İzinler** sayfasının sağ üstünde)
+3. **"Uygulamanın erişimi reddedildi / Kısıtlı ayar"** uyarısı çıkacak. Bu normal: Android, Play Store dışından
+   kurulan her uygulamada bunu gösterir. Sıra önemli:
+   - Önce **Erişilebilirlik › Yüklü uygulamalar › Dynamic Isle Ada**'ya dokun, uyarıyı gör ve **Kapat**
+   - Sonra **Ayarlar › Uygulamalar › Dynamic Isle › sağ üstteki ⋮ › Kısıtlı ayarlara izin ver**
+     (bu seçenek ancak uyarıyı bir kez gördükten sonra çıkar)
    - Tekrar **Erişilebilirlik › Yüklü uygulamalar › Dynamic Isle Ada** › aç
 
 Sonra uygulamadaki **Bildirim erişimi** ve **Pil kısıtlaması yok** adımlarını tamamla.
@@ -36,7 +36,7 @@ Sonra uygulamadaki **Bildirim erişimi** ve **Pil kısıtlaması yok** adımlar�
 
 **English:** Dynamic Island–style overlay for Android (tested on Samsung). Free, no ads, no internet permission.
 Download the APK from [Releases](https://github.com/SalihKocaturk/DynamicIsle-Beta/releases).
-If Android shows *"Restricted setting"*, open **Settings › Apps › Dynamic Isle › ⋮ › Allow restricted settings** (on Android 16+: **Apps › Dynamic Isle › Permissions › ⋮**).
+If Android shows *"Restricted setting"*, open **Settings › Apps › Dynamic Isle › ⋮ › Allow restricted settings** — this option only appears after you have tried to enable the accessibility service once and seen the warning.
 
 "Dynamic Island" is a trademark of Apple Inc. Dynamic Isle is not affiliated with Apple Inc.
 Bu depo yalnızca sürüm dosyalarını içerir; uygulamanın kaynak kodu burada değildir.
