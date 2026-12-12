@@ -7,7 +7,7 @@ mesajlar, kayıt, kronometre ve kilit açılış animasyonu.
 [Gizlilik politikası](https://salihkocaturk.github.io/DynamicIsle-Beta/privacy.html)
 
 > Beta sürüm. Samsung Galaxy S24 FE (One UI 9) üzerinde test edildi. Başka modellerde sorun görürsen
-> [buraya yaz](https://github.com/SalihKocaturk/DynamicIsle-Beta/issues) (telefon modeli + One UI sürümü).
+> [buraya yaz](https://github.com/SalihKocaturk/DynamicIsle-Beta/issues) (telefon modeli + One UI sürümü). İletişim: dynamicisle@gmail.com
 
 ## İndir
 [Son sürüm (APK)](https://github.com/SalihKocaturk/DynamicIsle-Beta/releases) — `DynamicIsle-…-beta.apk` dosyasını indir.
