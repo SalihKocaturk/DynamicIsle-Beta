@@ -1,0 +1,41 @@
+# Dynamic Isle — Android için dinamik ada
+
+Samsung telefonunun kamera deliğinin etrafında iPhone'daki gibi bir ada: müzik, şarj, fener, yol tarifi,
+mesajlar, kayıt, kronometre ve kilit açılış animasyonu.
+
+**Ücretsiz, reklamsız, internet izni yok.** Uygulama hiçbir veriyi telefondan dışarı gönderemez.
+[Gizlilik politikası](https://salihkocaturk.github.io/DynamicIsle-Beta/privacy.html)
+
+> Beta sürüm. Samsung Galaxy S24 FE (One UI 9) üzerinde test edildi. Başka modellerde sorun görürsen
+> [buraya yaz](https://github.com/SalihKocaturk/DynamicIsle-Beta/issues) (telefon modeli + One UI sürümü).
+
+## İndir
+[Son sürüm (APK)](https://github.com/SalihKocaturk/DynamicIsle-Beta/releases/latest) — `DynamicIsle-…-beta.apk` dosyasını indir.
+
+## Kurulum (3 adım)
+1. APK'yı aç ve **Yükle** de. "Bilinmeyen uygulamalar" izni sorarsa ver.
+2. Uygulamada **Erişilebilirlik**'e dokun, gösterilen adımları izle.
+3. **"Uygulamanın erişimi reddedildi / Kısıtlı ayar"** uyarısı çıkarsa bu normal: Android, Play Store dışından
+   kurulan her uygulamada bunu gösterir.
+   - Uyarıyı **Kapat**
+   - **Ayarlar › Uygulamalar › Dynamic Isle › sağ üstteki ⋮ › Kısıtlı ayarlara izin ver**
+   - Tekrar **Erişilebilirlik › Yüklü uygulamalar › Dynamic Isle Ada** › aç
+
+Sonra uygulamadaki **Bildirim erişimi** ve **Pil kısıtlaması yok** adımlarını tamamla.
+
+## Uygulama neden bu izinleri istiyor?
+| İzin | Neden |
+|---|---|
+| Erişilebilirlik | Adayı diğer uygulamaların üstünde göstermek. Ekran içeriği okunmaz. |
+| Bildirim erişimi | Müzik, mesaj, yol tarifi ve kayıt kartları. Sadece seçtiğin uygulamalar. |
+| Pil kısıtlaması yok | One UI'ın adayı arka planda uyutmaması için. |
+| Yakındaki cihazlar | Kulaklık pil seviyesi (isteğe bağlı). |
+
+---
+
+**English:** Dynamic Island–style overlay for Android (tested on Samsung). Free, no ads, no internet permission.
+Download the APK from [Releases](https://github.com/SalihKocaturk/DynamicIsle-Beta/releases/latest).
+If Android shows *"Restricted setting"*, open **Settings › Apps › Dynamic Isle › ⋮ › Allow restricted settings**.
+
+"Dynamic Island" is a trademark of Apple Inc. Dynamic Isle is not affiliated with Apple Inc.
+Bu depo yalnızca sürüm dosyalarını içerir; uygulamanın kaynak kodu burada değildir.
