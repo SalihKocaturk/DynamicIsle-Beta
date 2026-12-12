@@ -10,7 +10,7 @@ mesajlar, kayıt, kronometre ve kilit açılış animasyonu.
 > [buraya yaz](https://github.com/SalihKocaturk/DynamicIsle-Beta/issues) (telefon modeli + One UI sürümü).
 
 ## İndir
-[Son sürüm (APK)](https://github.com/SalihKocaturk/DynamicIsle-Beta/releases/latest) — `DynamicIsle-…-beta.apk` dosyasını indir.
+[Son sürüm (APK)](https://github.com/SalihKocaturk/DynamicIsle-Beta/releases) — `DynamicIsle-…-beta.apk` dosyasını indir.
 
 ## Kurulum (3 adım)
 1. APK'yı aç ve **Yükle** de. "Bilinmeyen uygulamalar" izni sorarsa ver.
@@ -34,7 +34,7 @@ Sonra uygulamadaki **Bildirim erişimi** ve **Pil kısıtlaması yok** adımlar�
 ---
 
 **English:** Dynamic Island–style overlay for Android (tested on Samsung). Free, no ads, no internet permission.
-Download the APK from [Releases](https://github.com/SalihKocaturk/DynamicIsle-Beta/releases/latest).
+Download the APK from [Releases](https://github.com/SalihKocaturk/DynamicIsle-Beta/releases).
 If Android shows *"Restricted setting"*, open **Settings › Apps › Dynamic Isle › ⋮ › Allow restricted settings**.
 
 "Dynamic Island" is a trademark of Apple Inc. Dynamic Isle is not affiliated with Apple Inc.
