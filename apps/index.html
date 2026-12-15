@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Dynamic Isle · Lensling · MeetIt</title>
+<meta name="claude:search" content="A link-in-bio page for an indie app developer listing three apps: Dynamic Isle, Lensling and MeetIt. Each app has a short description, its platforms and buttons to join the beta or download. Dark, iPhone-settings-style cards with app icons and a Turkish/English switch, like a Linktree page.">
+
+<meta name="description" content="Bağımsız uygulamalar: Dynamic Isle, Lensling ve MeetIt. Beta testlerine katıl.">
+<meta name="theme-color" content="#000000">
+<meta property="og:title" content="Dynamic Isle · Lensling · MeetIt">
+<meta property="og:description" content="Bağımsız uygulamalar. Beta testlerine katıl.">
+<meta property="og:image" content="img/dynamicisle.png">
+<link rel="icon" href="img/dynamicisle.png">
+<style>
+  :root {
+    --bg: #000;
+    --card: #1c1c1e;
+    --card2: #2c2c2e;
+    --text: #fff;
+    --muted: #8e8e93;
+    --line: rgba(255,255,255,.08);
+    --blue: #0a84ff;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, sans-serif;
+    line-height: 1.4;
+    padding: max(20px, env(safe-area-inset-top)) 16px max(28px, env(safe-area-inset-bottom));
+  }
+  main { max-width: 440px; margin: 0 auto; }
+
+  .top { display: flex; justify-content: flex-end; }
+  .lang {
+    background: var(--card); color: var(--muted); border: 0; border-radius: 999px;
+    font: 600 13px/1 inherit; font-family: inherit; padding: 8px 12px; cursor: pointer;
+  }
+  .lang b { color: var(--text); }
+
+  header { text-align: center; margin: 14px 0 26px; }
+  .pill {
+    width: 128px; height: 38px; margin: 0 auto 18px; border-radius: 999px; background: #000;
+    border: 1px solid rgba(255,255,255,.16);
+    display: flex; align-items: center; justify-content: space-between; padding: 0 12px;
+    box-shadow: 0 0 40px rgba(120,90,255,.25);
+  }
+  .pill .wave { display: flex; gap: 3px; align-items: center; }
+  .pill .wave i { width: 3px; border-radius: 2px; background: linear-gradient(#5ac8fa, #bf5af2); animation: w 1.1s ease-in-out infinite; }
+  .pill .wave i:nth-child(1){height:8px;animation-delay:-.2s}
+  .pill .wave i:nth-child(2){height:14px;animation-delay:-.5s}
+  .pill .wave i:nth-child(3){height:10px;animation-delay:-.8s}
+  .pill .wave i:nth-child(4){height:16px;animation-delay:-.35s}
+  .pill .cam { width: 12px; height: 12px; border-radius: 50%; background: #111; box-shadow: inset 0 0 0 2px #222; }
+  .pill .ring { width: 16px; height: 16px; border-radius: 50%; border: 2.5px solid #30d158; border-right-color: #1c3d27; }
+  @keyframes w { 50% { transform: scaleY(.45); } }
+  @media (prefers-reduced-motion: reduce) { .pill .wave i { animation: none; } }
+
+  h1 { font-size: 26px; font-weight: 700; letter-spacing: -.02em; }
+  .sub { color: var(--muted); font-size: 15px; margin-top: 6px; }
+  .stat {
+    display: inline-block; margin-top: 14px; padding: 6px 12px; border-radius: 999px;
+    background: rgba(48,209,88,.12); color: #30d158; font-size: 13px; font-weight: 600;
+  }
+
+  .app { background: var(--card); border-radius: 22px; padding: 18px; margin-bottom: 14px; }
+  .head { display: flex; gap: 14px; align-items: center; }
+  .head img { width: 60px; height: 60px; border-radius: 14px; flex: none; }
+  .head h2 { font-size: 19px; font-weight: 700; letter-spacing: -.01em; }
+  .tag { display: inline-block; margin-top: 4px; font-size: 12px; font-weight: 600; color: var(--muted); }
+  .tag .dot { display: inline-block; width: 7px; height: 7px; border-radius: 50%; margin-right: 5px; vertical-align: 1px; }
+  .desc { color: #d1d1d6; font-size: 15px; margin: 14px 0 16px; }
+
+  .steps { list-style: none; counter-reset: s; border-top: 1px solid var(--line); }
+  .steps li { counter-increment: s; border-bottom: 1px solid var(--line); }
+  .steps a, .steps span.row {
+    display: flex; align-items: center; gap: 12px; padding: 13px 2px; color: var(--text); text-decoration: none; font-size: 15px;
+  }
+  .steps .n::before {
+    content: counter(s); display: grid; place-items: center; width: 24px; height: 24px; border-radius: 50%;
+    background: var(--card2); color: var(--text); font-size: 13px; font-weight: 700; flex: none;
+  }
+  .steps .chev { margin-left: auto; color: #48484a; font-size: 18px; }
+
+  .btns { display: flex; gap: 10px; flex-wrap: wrap; }
+  .btn {
+    flex: 1 1 140px; text-align: center; text-decoration: none; font-weight: 600; font-size: 15px;
+    padding: 13px 14px; border-radius: 14px; background: var(--card2); color: var(--text);
+  }
+  .btn.primary { background: var(--blue); }
+  .links { display: flex; gap: 16px; flex-wrap: wrap; margin-top: 14px; }
+  .links a { color: var(--blue); text-decoration: none; font-size: 14px; font-weight: 500; }
+  .note { color: var(--muted); font-size: 13px; margin-top: 12px; }
+
+  footer { text-align: center; color: var(--muted); font-size: 13px; margin-top: 26px; }
+  footer a { color: var(--blue); text-decoration: none; }
+  footer .tm { font-size: 11px; margin-top: 14px; color: #636366; }
+
+  [data-en] { display: none; }
+  html[lang="en"] [data-tr] { display: none; }
+  html[lang="en"] [data-en] { display: revert; }
+</style>
+</head>
+<body>
+<main>
+  <div class="top">
+    <button class="lang" id="lang" aria-label="Dil / Language"><b data-tr>TR</b><span data-en>TR</span> · <span data-tr>EN</span><b data-en>EN</b></button>
+  </div>
+
+  <header>
+    <div class="pill" aria-hidden="true">
+      <span class="wave"><i></i><i></i><i></i><i></i></span>
+      <span class="cam"></span>
+      <span class="ring"></span>
+    </div>
+    <h1>Dynamic Isle · Lensling · MeetIt</h1>
+    <p class="sub">
+      <span data-tr>Bağımsız uygulama geliştirici. Telefonunu daha kullanışlı yapan uygulamalar.</span>
+      <span data-en>Indie app developer. Apps that make your phone more useful.</span>
+    </p>
+    <span class="stat"><span data-tr>460+ testçiyle birlikte geliştiriliyor</span><span data-en>Built together with 460+ testers</span></span>
+  </header>
+
+  <!-- Dynamic Isle -->
+  <section class="app" id="dynamic-isle">
+    <div class="head">
+      <img src="img/dynamicisle.png" alt="Dynamic Isle">
+      <div>
+        <h2>Dynamic Isle</h2>
+        <span class="tag"><span class="dot" style="background:#ff9f0a"></span><span data-tr>Android · Ücretsiz beta</span><span data-en>Android · Free beta</span></span>
+      </div>
+    </div>
+    <p class="desc">
+      <span data-tr>Kamera deliğinin etrafında yaşayan bir ada: şarj animasyonları, müzik, gelen arama, fener, navigasyon ve bildirimler. Reklamsız, internet izni yok.</span>
+      <span data-en>An island that lives around your camera cutout: charging animations, music, calls, flashlight, navigation and notifications. No ads, no internet permission.</span>
+    </p>
+    <ol class="steps">
+      <li><a href="https://groups.google.com/g/dynamicisle-testers"><span class="n"></span>
+        <span data-tr>Testçi grubuna katıl</span><span data-en>Join the tester group</span><span class="chev">›</span></a></li>
+      <li><a href="https://play.google.com/apps/testing/com.dynamicisle.dynamic_isle"><span class="n"></span>
+        <span data-tr>Aynı hesapla “Test kullanıcısı ol”a bas</span><span data-en>Tap “Become a tester” with the same account</span><span class="chev">›</span></a></li>
+      <li><span class="row"><span class="n"></span>
+        <span data-tr>Play Store'dan Dynamic Isle'ı yükle</span><span data-en>Install Dynamic Isle from the Play Store</span></span></li>
+    </ol>
+    <div class="links">
+      <a href="https://youtube.com/shorts/5wALCNkiy3s"><span data-tr>Kurulum videosu</span><span data-en>Setup video</span></a>
+      <a href="https://forms.gle/mVDWR5mChvmbygWY9"><span data-tr>Hata bildir</span><span data-en>Report a bug</span></a>
+      <a href="https://salihkocaturk.github.io/DynamicIsle-Beta/privacy.html"><span data-tr>Gizlilik</span><span data-en>Privacy</span></a>
+    </div>
+  </section>
+
+  <!-- Lensling -->
+  <section class="app" id="lensling">
+    <div class="head">
+      <img src="img/lensling.png" alt="Lensling">
+      <div>
+        <h2>Lensling</h2>
+        <span class="tag"><span class="dot" style="background:#0a84ff"></span>Android · macOS · Windows</span>
+      </div>
+    </div>
+    <p class="desc">
+      <span data-tr>Telefonunun kamerasını Mac ve Windows için düşük gecikmeli bir web kamerasına çevirir. USB ya da Wi‑Fi ile çalışır, hesap ve bulut yok.</span>
+      <span data-en>Turns your phone camera into a low-latency webcam for Mac and Windows. Works over USB or Wi‑Fi, no account, no cloud.</span>
+    </p>
+    <div class="btns">
+      <a class="btn primary" href="https://salihkocaturk.github.io/lensling-releases/"><span data-tr>İndir</span><span data-en>Download</span></a>
+    </div>
+    <p class="note">
+      <span data-tr>Android beta yakında Play Store'da, Dynamic Isle testçi grubuna açılacak.</span>
+      <span data-en>Android beta is coming to the Play Store soon, open to the Dynamic Isle tester group.</span>
+    </p>
+  </section>
+
+  <!-- MeetIt -->
+  <section class="app" id="meetit">
+    <div class="head">
+      <img src="img/meetit.png" alt="MeetIt">
+      <div>
+        <h2>MeetIt</h2>
+        <span class="tag"><span class="dot" style="background:#30d158"></span><span data-tr>iOS · Android · Yayında</span><span data-en>iOS · Android · Live</span></span>
+      </div>
+    </div>
+    <p class="desc">
+      <span data-tr>Arkadaşınla buluşacak yer bulmak zor mu? MeetIt ikinizin kişiliğine uyan ortak bir mekan seçer.</span>
+      <span data-en>Can't decide where to meet? MeetIt picks a place that suits both you and your friend.</span>
+    </p>
+    <div class="btns">
+      <a class="btn" href="https://apps.apple.com/tr/app/meetit/id6800778351">App Store</a>
+      <a class="btn" href="https://play.google.com/store/apps/details?id=com.kocaturksalih.meetit">Google Play</a>
+    </div>
+  </section>
+
+  <footer>
+    <span data-tr>Soru ve öneriler:</span><span data-en>Questions and ideas:</span>
+    <a href="mailto:dynamicisle@gmail.com">dynamicisle@gmail.com</a>
+    <p class="tm">
+      <span data-tr>Dynamic Island, Apple Inc.'in ticari markasıdır. Dynamic Isle'ın Apple ile bir bağlantısı yoktur.</span>
+      <span data-en>Dynamic Island is a trademark of Apple Inc. Dynamic Isle is not affiliated with Apple.</span>
+    </p>
+  </footer>
+</main>
+<script>
+  (function () {
+    var root = document.documentElement;
+    var saved = null;
+    try { saved = localStorage.getItem('lang'); } catch (e) {}
+    var lang = saved || ((navigator.language || 'tr').toLowerCase().indexOf('tr') === 0 ? 'tr' : 'en');
+    root.lang = lang;
+    document.getElementById('lang').addEventListener('click', function () {
+      lang = root.lang === 'tr' ? 'en' : 'tr';
+      root.lang = lang;
+      try { localStorage.setItem('lang', lang); } catch (e) {}
+    });
+  })();
+</script>
+</body>
+</html>
