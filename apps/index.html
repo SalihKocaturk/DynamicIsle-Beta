@@ -98,6 +98,34 @@
   footer a { color: var(--blue); text-decoration: none; }
   footer .tm { font-size: 11px; margin-top: 14px; color: #636366; }
 
+  .app { display: flex; flex-direction: column; }
+  .app .grow { flex: 1; }
+
+  /* Geniş ekran: üç kart yan yana, büyük başlık, arkada hafif ışık */
+  @media (min-width: 900px) {
+    body {
+      padding: 48px 32px 56px;
+      background:
+        radial-gradient(900px 420px at 50% -80px, rgba(120,90,255,.22), transparent 70%),
+        radial-gradient(600px 300px at 85% 30%, rgba(10,132,255,.10), transparent 70%),
+        var(--bg);
+      min-height: 100vh;
+    }
+    main { max-width: 1120px; }
+    header { margin: 8px 0 44px; }
+    .pill { width: 168px; height: 48px; margin-bottom: 26px; }
+    h1 { font-size: 44px; }
+    .sub { font-size: 18px; margin-top: 10px; }
+    .apps { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; align-items: stretch; }
+    .app { margin: 0; padding: 24px; border: 1px solid var(--line); transition: transform .2s ease, border-color .2s ease; }
+    .app:hover { transform: translateY(-3px); border-color: rgba(255,255,255,.16); }
+    .head img { width: 68px; height: 68px; border-radius: 16px; }
+    .steps a:hover .chev, .links a:hover { opacity: .8; }
+    .btn:hover { filter: brightness(1.15); }
+    footer { margin-top: 40px; }
+  }
+  @media (min-width: 900px) and (prefers-reduced-motion: reduce) { .app { transition: none; } .app:hover { transform: none; } }
+
   [data-en] { display: none; }
   html[lang="en"] [data-tr] { display: none; }
   html[lang="en"] [data-en] { display: revert; }
@@ -123,6 +151,7 @@
     <span class="stat"><span data-tr>460+ testçiyle birlikte geliştiriliyor</span><span data-en>Built together with 460+ testers</span></span>
   </header>
 
+  <div class="apps">
   <!-- Dynamic Isle -->
   <section class="app" id="dynamic-isle">
     <div class="head">
@@ -132,7 +161,7 @@
         <span class="tag"><span class="dot" style="background:#ff9f0a"></span><span data-tr>Android · Ücretsiz beta</span><span data-en>Android · Free beta</span></span>
       </div>
     </div>
-    <p class="desc">
+    <p class="desc grow">
       <span data-tr>Kamera deliğinin etrafında yaşayan bir ada: şarj animasyonları, müzik, gelen arama, fener, navigasyon ve bildirimler. Reklamsız, internet izni yok.</span>
       <span data-en>An island that lives around your camera cutout: charging animations, music, calls, flashlight, navigation and notifications. No ads, no internet permission.</span>
     </p>
@@ -160,7 +189,7 @@
         <span class="tag"><span class="dot" style="background:#0a84ff"></span>Android · macOS · Windows</span>
       </div>
     </div>
-    <p class="desc">
+    <p class="desc grow">
       <span data-tr>Telefonunun kamerasını Mac ve Windows için düşük gecikmeli bir web kamerasına çevirir. USB ya da Wi‑Fi ile çalışır, hesap ve bulut yok.</span>
       <span data-en>Turns your phone camera into a low-latency webcam for Mac and Windows. Works over USB or Wi‑Fi, no account, no cloud.</span>
     </p>
@@ -182,7 +211,7 @@
         <span class="tag"><span class="dot" style="background:#30d158"></span><span data-tr>iOS · Android · Yayında</span><span data-en>iOS · Android · Live</span></span>
       </div>
     </div>
-    <p class="desc">
+    <p class="desc grow">
       <span data-tr>Arkadaşınla buluşacak yer bulmak zor mu? MeetIt ikinizin kişiliğine uyan ortak bir mekan seçer.</span>
       <span data-en>Can't decide where to meet? MeetIt picks a place that suits both you and your friend.</span>
     </p>
@@ -191,6 +220,7 @@
       <a class="btn" href="https://play.google.com/store/apps/details?id=com.kocaturksalih.meetit">Google Play</a>
     </div>
   </section>
+  </div>
 
   <footer>
     <span data-tr>Soru ve öneriler:</span><span data-en>Questions and ideas:</span>
